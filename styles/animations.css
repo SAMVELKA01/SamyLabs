@@ -1,0 +1,8 @@
+:root {
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  transition-duration: var(--normal);
+  transition-timing-function: var(--ease-default);
+}

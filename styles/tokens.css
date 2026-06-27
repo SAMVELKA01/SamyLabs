@@ -1,0 +1,68 @@
+:root {
+  /* Colors */
+  --background: #0b1020;
+  --surface: #111827;
+  --surface-secondary: #1f2937;
+
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+
+  --border: #374151;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Typography */
+  --display: 72px;
+  --h1: 60px;
+  --h2: 48px;
+  --h3: 36px;
+  --h4: 30px;
+  --h5: 24px;
+
+  --body-lg: 18px;
+  --body: 16px;
+  --small: 14px;
+  --caption: 12px;
+
+  /* Layout */
+  --container: 1440px;
+  --reading: 820px;
+
+  /* Animation */
+  --fast: 150ms;
+  --normal: 250ms;
+  --slow: 400ms;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgb(0 0 0 / 8%);
+  --shadow-md: 0 8px 30px rgb(0 0 0 / 12%);
+  --shadow-lg: 0 20px 60px rgb(0 0 0 / 18%);
+  --shadow-glow: 0 0 30px rgb(59 130 246 / 20%);
+}

@@ -1,0 +1,21 @@
+.container-app {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+.container-reading {
+  width: min(100% - 2rem, var(--reading));
+  margin-inline: auto;
+}
+
+.glass {
+  backdrop-filter: blur(20px);
+  background: rgb(255 255 255 / 4%);
+  border: 1px solid rgb(255 255 255 / 6%);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
